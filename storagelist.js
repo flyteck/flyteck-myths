@@ -5,6 +5,8 @@ const flyteck = '<a href="https://www.chickensmoothie.com/Forum/memberlist.php?m
 const thelegendleg = '<a href="https://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=597058">thelegendleg</a>';
 const concept = '<a href="https://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=6921">Concept</a>';
 const far = '<a href="https://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=631842">far</a>';
+const birch = '<a href="https://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=788713">birch.</a>';
+const eleutheromania = '<a href="https://www.chickensmoothie.com/Forum/memberlist.php?mode=viewprofile&u=210461">eleutheromania</a>';
 
 //myth list
 const morpho = [
@@ -22,11 +24,13 @@ const cobalt = [
   { artist: 'by ' + flyteck, url: "../img/symhscobalt.png"},
   { artist: 'by ' + thelegendleg, url: "https://f2.toyhou.se/file/f2-toyhou-se/images/126773009_iFIVclGMGFIBtUQ.png"},
   { artist: 'by ' + flyteck, url: "../artstorage/cobalt/ychcobalt.png"},
+  { artist: 'by ' + birch, url: "../artstorage/cobalt/cobaltbirch.png"},
 
 ];
 
 const archer = [
   { artist: 'by ' + flyteck, url: "../img/symhsarcher.png"},
+  { artist: 'by ' + eleutheromania, url: "../artstorage/archer/eleuarcher.png"},
 ];
 
 const friday = [

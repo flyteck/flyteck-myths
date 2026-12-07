@@ -503,11 +503,12 @@ ol li.open:before {
 }
 
 #gallery .artist-name {
+	font-size: 85%;
 	display: block;
 	background: black;
 	position: absolute;
 	width: 100%;
-	padding: 2px 4px;
+	padding: 2px 4px 4px;
 	left: 0;
 	bottom: 0;
 	transition: 200ms ease;
@@ -538,6 +539,7 @@ ol li.open:before {
 }
 
 #gallery .image-wrapper.open .artist-name {
+	font-size: inherit;
 	padding: 20px 20px 40px;
 	background: rgba(0,0,0,0.5);
 	backdrop-filter: blur(4px);
