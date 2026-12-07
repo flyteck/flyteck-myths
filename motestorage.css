@@ -212,7 +212,7 @@ footer, footer.container {
 }
 
 #directory img {
-	height: 225px;
+	height: 200px;
 	filter: drop-shadow(0.5px 0px 0px #c6e4cd)
     drop-shadow(-0.5px 0px 0px #c6e4cd)
     drop-shadow(0px 0.5px 0px #c6e4cd)
@@ -278,10 +278,14 @@ footer, footer.container {
 }
 
 #prevnext {
-	position: absolute;
-	bottom: 0;
-	right: 0;
-	margin: 6px;
+	position: relative;
+    right: -10px;
+    bottom: 5px;
+    width: 100%;
+    display: block;
+    text-align: right;
+    margin: 0;
+    height: 0;
 }
 
 #prevnext i {
@@ -290,6 +294,29 @@ footer, footer.container {
 
 #prevnext a {
 	padding: 4px;
+}
+
+#nav-dropdown {
+	background-color: var(--dark);
+	border: none;
+	border-radius: 4px;
+	color: var(--white);
+	font-family: inherit;
+	font-size: inherit;
+	padding: 1px 0 2px;
+	margin: 0;
+	width: 80px;
+	cursor: pointer;
+}
+
+.disabled {
+	pointer-events: none;
+	opacity: 0.5;
+}
+
+.hidden {
+	display: none;
+	pointer-events: none;
 }
 
 #character #main-image {
@@ -310,7 +337,6 @@ footer, footer.container {
 }
 
 #character-box {
-	position: relative;
 	margin: 40px 0;
 	height: 350px;
 	width: 600px;
@@ -438,6 +464,95 @@ ol li.open:before {
 
 .badge.closed {
 	background: var(--cancel);
+}
+
+/********************* Gallery *********************/
+
+.container:has(#gallery) {
+	flex-grow: 1;
+}
+
+#gallery {
+	width: 100%;
+}
+
+#gallery .image-wrapper {
+	width: calc(25% - 10px);
+	aspect-ratio: 1;
+	border: 1px solid white;
+	border-radius: 4px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 10px;
+	margin: 5px;
+	flex-direction: column;
+	position: relative;
+	overflow: hidden;
+	transition: background 300ms ease;
+}
+
+#gallery .image-wrapper:hover, #gallery .image-wrapper:focus {
+	background: rgba(0,0,0,0.25);
+}
+
+#gallery .image-wrapper img {
+	max-width: 100%;
+	max-height: 100%;
+	transition: 300ms ease;
+}
+
+#gallery .artist-name {
+	display: block;
+	background: black;
+	position: absolute;
+	width: 100%;
+	padding: 2px 4px;
+	left: 0;
+	bottom: 0;
+	transition: 200ms ease;
+	opacity: 0;
+}
+
+#gallery .image-wrapper:hover .artist-name, #gallery .image-wrapper:focus .artist-name, #gallery .image-wrapper .artist-name:has(a:focus)  {
+	opacity: 1;
+}
+
+#gallery.flex-wrapper {
+	justify-content: flex-start;
+	text-align: center;
+	flex-wrap: wrap;
+}
+
+#gallery .image-wrapper.open {
+	background: black;
+	width: 100vw;
+    height: 100vh;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 5;
+    margin: 0;
+    border-radius: 0;
+    border: none;
+}
+
+#gallery .image-wrapper.open .artist-name {
+	padding: 20px 20px 40px;
+	background: rgba(0,0,0,0.5);
+	backdrop-filter: blur(4px);
+}
+
+#gallery .image-wrapper.open:focus {
+	outline: none;
+}
+
+#gallery .image-wrapper.open img {
+	padding: 2%;
+}
+
+body.locked #gallery .image-wrapper {
+	transition: none;
 }
 
 /********************* Media Queries *********************/
